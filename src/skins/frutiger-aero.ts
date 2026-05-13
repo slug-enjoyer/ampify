@@ -10,9 +10,9 @@ const frutigerAero: SkinManifest = {
     bg1: 'rgba(180, 220, 255, 0.15)',
     bg2: 'rgba(140, 200, 255, 0.2)',
     bg3: 'rgba(100, 180, 255, 0.3)',
-    fg1: '#003366',
-    fg2: '#336699',
-    accent: '#0077cc',
+    fg1: '#e8f4ff',
+    fg2: 'rgba(180, 220, 255, 0.75)',
+    accent: '#66ccff',
     border: 'rgba(100,160,220,0.5)',
 
     lcdBg: 'rgba(0, 40, 100, 0.7)',
@@ -27,7 +27,7 @@ const frutigerAero: SkinManifest = {
     btnHover: 'rgba(255,255,255,0.4)',
     btnActive: 'rgba(0, 120, 220, 0.6)',
     btnBorder: 'rgba(100,180,255,0.6)',
-    btnFg: '#003366',
+    btnFg: '#e8f4ff',
 
     seekFilled: 'linear-gradient(90deg, #0077cc, #44aaff)',
     seekEmpty: 'rgba(0,50,100,0.3)',
