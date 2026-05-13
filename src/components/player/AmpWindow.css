@@ -1,0 +1,41 @@
+/* Shared styles for all draggable player windows */
+.amp-window {
+  position: fixed;
+  background: var(--amp-bg1);
+  border: var(--amp-border-width) var(--amp-border-style, solid) var(--amp-border);
+  border-radius: var(--amp-radius);
+  box-shadow: var(--amp-shadow);
+  z-index: 100;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  /* prevent text selection during drag */
+  user-select: none;
+}
+
+/* Glassmorphism effect layer */
+.skin-glass .amp-window {
+  backdrop-filter: blur(20px) saturate(1.8);
+  -webkit-backdrop-filter: blur(20px) saturate(1.8);
+}
+
+/* CRT scanlines overlay on full window */
+.skin-crt .amp-window::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: repeating-linear-gradient(
+    0deg,
+    transparent,
+    transparent 2px,
+    rgba(0, 0, 0, 0.1) 2px,
+    rgba(0, 0, 0, 0.1) 4px
+  );
+  pointer-events: none;
+  z-index: 9999;
+}
+
+/* Bloom glow effect */
+.skin-bloom .amp-window {
+  filter: saturate(1.2);
+}

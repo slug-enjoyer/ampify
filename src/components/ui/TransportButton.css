@@ -1,0 +1,54 @@
+.amp-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--amp-btn-bg);
+  color: var(--amp-btn-fg);
+  border: var(--amp-border-width) solid var(--amp-btn-border);
+  border-radius: var(--amp-radius);
+  cursor: pointer;
+  font-family: var(--amp-font-ui);
+  font-size: 11px;
+  letter-spacing: 0.5px;
+  transition: background 0.1s, box-shadow 0.1s, color 0.1s;
+  user-select: none;
+  padding: 0;
+  line-height: 1;
+  -webkit-tap-highlight-color: transparent;
+}
+
+.amp-btn:hover {
+  background: var(--amp-btn-hover);
+}
+
+.amp-btn:active,
+.amp-btn.active {
+  background: var(--amp-btn-active);
+  color: var(--amp-bg1);
+}
+
+.skin-glow .amp-btn:hover {
+  box-shadow: 0 0 8px var(--amp-accent);
+}
+
+.amp-btn--sm {
+  width: 26px;
+  height: 18px;
+  font-size: 10px;
+}
+
+.amp-btn--md {
+  width: 32px;
+  height: 22px;
+  font-size: 13px;
+}
+
+.amp-btn--lg {
+  width: 40px;
+  height: 28px;
+  font-size: 16px;
+}
+
+.amp-btn__icon {
+  pointer-events: none;
+}

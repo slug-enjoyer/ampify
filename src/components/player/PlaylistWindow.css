@@ -1,0 +1,123 @@
+.amp-playlist-window {
+  width: 280px;
+}
+
+.amp-playlist-body {
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+}
+
+.amp-playlist-selector {
+  display: flex;
+  gap: 4px;
+  padding: 6px;
+  border-bottom: 1px solid var(--amp-border);
+  background: var(--amp-bg2);
+}
+
+.amp-select {
+  flex: 1;
+  background: var(--amp-bg1);
+  color: var(--amp-fg1);
+  border: var(--amp-border-width) solid var(--amp-border);
+  border-radius: var(--amp-radius);
+  font-family: var(--amp-font-ui);
+  font-size: 10px;
+  padding: 3px 5px;
+  cursor: pointer;
+  outline: none;
+}
+
+.amp-select:focus {
+  border-color: var(--amp-accent);
+}
+
+.amp-select option {
+  background: var(--amp-bg2);
+  color: var(--amp-fg1);
+}
+
+.amp-tracklist {
+  max-height: 240px;
+  overflow-y: auto;
+  background: var(--amp-bg1);
+  scrollbar-width: thin;
+  scrollbar-color: var(--amp-border) var(--amp-bg1);
+}
+
+.amp-tracklist::-webkit-scrollbar {
+  width: 6px;
+}
+
+.amp-tracklist::-webkit-scrollbar-track {
+  background: var(--amp-bg1);
+}
+
+.amp-tracklist::-webkit-scrollbar-thumb {
+  background: var(--amp-border);
+  border-radius: 3px;
+}
+
+.amp-tracklist__empty {
+  padding: 12px;
+  text-align: center;
+  color: var(--amp-fg2);
+  font-family: var(--amp-font-ui);
+  font-size: 10px;
+  opacity: 0.6;
+}
+
+.amp-track-row {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  padding: 4px 6px;
+  cursor: pointer;
+  border-bottom: 1px solid rgba(128, 128, 128, 0.08);
+  transition: background 0.1s;
+}
+
+.amp-track-row:hover {
+  background: var(--amp-bg2);
+}
+
+.amp-track-row--active {
+  background: var(--amp-bg3);
+  color: var(--amp-accent);
+}
+
+.amp-track-num {
+  font-family: var(--amp-font-ui);
+  font-size: 9px;
+  color: var(--amp-fg2);
+  width: 18px;
+  text-align: right;
+  flex-shrink: 0;
+}
+
+.amp-track-row--active .amp-track-num {
+  color: var(--amp-accent);
+}
+
+.amp-track-name {
+  flex: 1;
+  font-family: var(--amp-font-ui);
+  font-size: 10px;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  color: var(--amp-fg1);
+}
+
+.amp-track-row--active .amp-track-name {
+  color: var(--amp-accent);
+  text-shadow: 0 0 6px var(--amp-accent);
+}
+
+.amp-track-dur {
+  font-family: var(--amp-font-ui);
+  font-size: 9px;
+  color: var(--amp-fg2);
+  flex-shrink: 0;
+}

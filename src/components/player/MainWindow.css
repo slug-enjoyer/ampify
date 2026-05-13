@@ -1,0 +1,114 @@
+.amp-main-window {
+  width: 275px;
+}
+
+.amp-main-body {
+  padding: 8px;
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+  overflow: hidden;
+}
+
+.amp-track-display {
+  display: flex;
+  gap: 8px;
+}
+
+.amp-album-art {
+  width: 70px;
+  height: 70px;
+  flex-shrink: 0;
+  background: var(--amp-art-bg);
+  border: var(--amp-border-width) solid var(--amp-border);
+  border-radius: var(--amp-radius);
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+}
+
+.amp-album-art__placeholder {
+  font-size: 28px;
+  color: var(--amp-fg2);
+  opacity: 0.4;
+}
+
+.amp-track-info {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+}
+
+.amp-track-title {
+  font-size: 13px !important;
+}
+
+.amp-track-artist {
+  font-size: 11px !important;
+  opacity: 0.8;
+}
+
+.amp-track-album {
+  font-size: 10px !important;
+  opacity: 0.6;
+}
+
+.amp-time-row {
+  display: flex;
+  align-items: baseline;
+  margin-top: 2px;
+}
+
+.amp-time-sep {
+  font-family: var(--amp-font-ui);
+  font-size: 10px;
+  color: var(--amp-fg2);
+  margin: 0 2px;
+}
+
+.amp-seek-row {
+  padding: 0 2px;
+}
+
+.amp-controls-row {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  flex-wrap: wrap;
+}
+
+.amp-transport {
+  display: flex;
+  gap: 3px;
+  align-items: center;
+}
+
+.amp-extras {
+  display: flex;
+  gap: 3px;
+}
+
+.amp-volume-row {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  flex: 1;
+  min-width: 60px;
+}
+
+.amp-vol-label {
+  font-family: var(--amp-font-ui);
+  font-size: 9px;
+  color: var(--amp-fg2);
+  letter-spacing: 1px;
+  flex-shrink: 0;
+}
+
+.amp-volume-bar {
+  flex: 1;
+}

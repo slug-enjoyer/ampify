@@ -1,0 +1,31 @@
+.amp-eq-window {
+  width: 275px;
+}
+
+.amp-eq-body {
+  overflow: hidden;
+}
+
+.amp-eq-canvas {
+  display: block;
+  width: 100%;
+  height: 80px;
+  image-rendering: pixelated;
+}
+
+.amp-eq-labels {
+  display: flex;
+  justify-content: space-around;
+  padding: 2px 4px 5px;
+  background: var(--amp-bg2);
+  border-top: 1px solid var(--amp-border);
+}
+
+.amp-eq-label {
+  font-family: var(--amp-font-ui);
+  font-size: 8px;
+  color: var(--amp-fg2);
+  letter-spacing: 0.3px;
+  flex: 1;
+  text-align: center;
+}

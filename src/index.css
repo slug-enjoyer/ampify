@@ -1,0 +1,224 @@
+@import "tailwindcss";
+
+/* ===== DEFAULT SKIN VARIABLES (overridden by skin engine) ===== */
+:root {
+  --amp-bg1: #111111;
+  --amp-bg2: #1a1a1a;
+  --amp-bg3: #222222;
+  --amp-fg1: #00ff44;
+  --amp-fg2: #008822;
+  --amp-accent: #ff6600;
+  --amp-border: #333333;
+
+  --amp-lcd-bg: #000d00;
+  --amp-lcd-fg: #00ff44;
+  --amp-lcd-glow: rgba(0, 255, 68, 0.35);
+
+  --amp-eq-bar: #00ff44;
+  --amp-eq-peak: #ff3300;
+  --amp-eq-bg: #001100;
+
+  --amp-btn-bg: #1e1e1e;
+  --amp-btn-hover: #2a2a2a;
+  --amp-btn-active: #ff6600;
+  --amp-btn-border: #3a3a3a;
+  --amp-btn-fg: #00cc33;
+
+  --amp-seek-filled: #ff6600;
+  --amp-seek-empty: #222222;
+  --amp-seek-thumb: #ff8800;
+
+  --amp-title-bg: #0a2a0a;
+  --amp-title-fg: #00ff44;
+
+  --amp-art-bg: #0a0a0a;
+
+  --amp-font-display: 'VT323', 'Share Tech Mono', monospace;
+  --amp-font-ui: 'Share Tech Mono', monospace;
+
+  --amp-radius: 2px;
+  --amp-border-width: 2px;
+  --amp-border-style: solid;
+  --amp-shadow: 0 4px 24px rgba(0, 0, 0, 0.9);
+  --amp-eq-gap: 2px;
+  --amp-eq-radius: 1px;
+}
+
+/* ===== GLOBAL RESET ===== */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html,
+body {
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  font-family: var(--amp-font-ui);
+  background: #0a0a12;
+}
+
+#root {
+  width: 100%;
+  height: 100%;
+  position: relative;
+}
+
+/* App background */
+.amp-app-bg {
+  position: fixed;
+  inset: 0;
+  background:
+    radial-gradient(ellipse at 30% 20%, rgba(0, 80, 40, 0.08) 0%, transparent 60%),
+    radial-gradient(ellipse at 70% 80%, rgba(40, 0, 80, 0.08) 0%, transparent 60%),
+    #0a0a12;
+  z-index: 0;
+}
+
+/* ===== SKIN PICKER ===== */
+.amp-skin-picker {
+  position: fixed;
+  top: 12px;
+  right: 12px;
+  z-index: 200;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  align-items: flex-end;
+}
+
+.amp-skin-picker__label {
+  font-family: var(--amp-font-ui);
+  font-size: 9px;
+  color: var(--amp-fg2);
+  letter-spacing: 1px;
+  text-transform: uppercase;
+}
+
+.amp-skin-picker__grid {
+  display: flex;
+  gap: 4px;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+}
+
+.amp-skin-chip {
+  background: var(--amp-bg2);
+  border: 1px solid var(--amp-border);
+  color: var(--amp-fg1);
+  font-family: var(--amp-font-ui);
+  font-size: 9px;
+  padding: 3px 7px;
+  border-radius: 2px;
+  cursor: pointer;
+  letter-spacing: 0.5px;
+  transition: all 0.1s;
+  white-space: nowrap;
+}
+
+.amp-skin-chip:hover,
+.amp-skin-chip--active {
+  background: var(--amp-accent);
+  color: var(--amp-bg1);
+  border-color: var(--amp-accent);
+}
+
+/* ===== LOGIN SCREEN ===== */
+.amp-login {
+  position: fixed;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 300;
+}
+
+.amp-login-card {
+  background: var(--amp-bg2);
+  border: var(--amp-border-width) solid var(--amp-border);
+  border-radius: var(--amp-radius);
+  box-shadow: var(--amp-shadow);
+  padding: 32px 40px;
+  text-align: center;
+  max-width: 320px;
+  width: 90%;
+}
+
+.amp-login-logo {
+  font-family: var(--amp-font-display);
+  font-size: 52px;
+  color: var(--amp-accent);
+  text-shadow: 0 0 20px var(--amp-accent);
+  margin-bottom: 8px;
+  letter-spacing: 4px;
+}
+
+.amp-login-tagline {
+  font-family: var(--amp-font-ui);
+  font-size: 10px;
+  color: var(--amp-fg2);
+  letter-spacing: 2.5px;
+  text-transform: uppercase;
+  margin-bottom: 28px;
+}
+
+.amp-login-btn {
+  background: #1db954;
+  color: #000;
+  border: none;
+  border-radius: 24px;
+  padding: 12px 28px;
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 1px;
+  cursor: pointer;
+  transition: transform 0.1s, box-shadow 0.1s;
+  font-family: var(--amp-font-ui);
+}
+
+.amp-login-btn:hover {
+  transform: scale(1.03);
+  box-shadow: 0 0 20px rgba(29, 185, 84, 0.4);
+}
+
+.amp-login-note {
+  margin-top: 16px;
+  font-family: var(--amp-font-ui);
+  font-size: 9px;
+  color: var(--amp-fg2);
+  opacity: 0.6;
+  letter-spacing: 0.5px;
+}
+
+/* ===== SKIN IMPORT ===== */
+.amp-import-skin {
+  position: fixed;
+  bottom: 12px;
+  left: 12px;
+  z-index: 200;
+  display: flex;
+  gap: 4px;
+  align-items: center;
+}
+
+.amp-import-btn {
+  background: var(--amp-bg2);
+  border: 1px solid var(--amp-border);
+  color: var(--amp-fg2);
+  font-family: var(--amp-font-ui);
+  font-size: 9px;
+  padding: 4px 8px;
+  border-radius: 2px;
+  cursor: pointer;
+  letter-spacing: 0.5px;
+  transition: all 0.1s;
+}
+
+.amp-import-btn:hover {
+  color: var(--amp-fg1);
+  border-color: var(--amp-fg1);
+}

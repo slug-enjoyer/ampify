@@ -1,0 +1,308 @@
+.setup-overlay {
+  position: fixed;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 400;
+  padding: 16px;
+}
+
+.setup-card {
+  background: var(--amp-bg2);
+  border: var(--amp-border-width) solid var(--amp-border);
+  border-radius: var(--amp-radius);
+  box-shadow: var(--amp-shadow);
+  width: 100%;
+  max-width: 420px;
+  overflow: hidden;
+}
+
+/* ── Header ── */
+.setup-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: var(--amp-title-bg);
+  padding: 8px 14px;
+  border-bottom: var(--amp-border-width) solid var(--amp-border);
+}
+
+.setup-logo {
+  font-family: var(--amp-font-display);
+  font-size: 22px;
+  color: var(--amp-accent);
+  text-shadow: 0 0 12px var(--amp-accent);
+  letter-spacing: 3px;
+}
+
+.setup-step-badge {
+  font-family: var(--amp-font-ui);
+  font-size: 9px;
+  color: var(--amp-fg2);
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+  background: var(--amp-bg3);
+  padding: 2px 6px;
+  border-radius: 2px;
+  border: 1px solid var(--amp-border);
+}
+
+/* ── Body ── */
+.setup-body {
+  padding: 20px;
+}
+
+.setup-intro {
+  font-family: var(--amp-font-ui);
+  font-size: 11px;
+  color: var(--amp-fg2);
+  line-height: 1.6;
+  margin-bottom: 18px;
+  letter-spacing: 0.3px;
+}
+
+.setup-intro strong {
+  color: var(--amp-fg1);
+}
+
+/* ── Step list ── */
+.setup-steps {
+  list-style: none;
+  counter-reset: step;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  margin: 0 0 20px;
+  padding: 0;
+}
+
+.setup-steps li {
+  counter-increment: step;
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+  font-family: var(--amp-font-ui);
+  font-size: 10px;
+  color: var(--amp-fg2);
+  padding-left: 22px;
+  position: relative;
+  letter-spacing: 0.3px;
+  line-height: 1.5;
+}
+
+.setup-steps li::before {
+  content: counter(step);
+  position: absolute;
+  left: 0;
+  top: 0;
+  font-family: var(--amp-font-display);
+  font-size: 14px;
+  color: var(--amp-accent);
+  line-height: 1;
+  min-width: 14px;
+}
+
+.setup-steps strong {
+  color: var(--amp-fg1);
+}
+
+.setup-link {
+  color: var(--amp-accent);
+  text-decoration: none;
+  letter-spacing: 0;
+}
+
+.setup-link:hover {
+  text-decoration: underline;
+}
+
+/* ── Redirect URI ── */
+.setup-uri-row {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.setup-uri {
+  flex: 1;
+  background: var(--amp-lcd-bg);
+  color: var(--amp-lcd-fg);
+  font-family: var(--amp-font-ui);
+  font-size: 10px;
+  padding: 5px 8px;
+  border-radius: 2px;
+  border: 1px solid var(--amp-border);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  text-shadow: 0 0 6px var(--amp-lcd-glow);
+  letter-spacing: 0.3px;
+}
+
+.setup-copy-btn {
+  background: var(--amp-btn-bg);
+  border: 1px solid var(--amp-btn-border);
+  color: var(--amp-btn-fg);
+  font-family: var(--amp-font-ui);
+  font-size: 9px;
+  padding: 4px 8px;
+  border-radius: 2px;
+  cursor: pointer;
+  flex-shrink: 0;
+  letter-spacing: 0.5px;
+  transition: all 0.15s;
+  white-space: nowrap;
+}
+
+.setup-copy-btn:hover {
+  background: var(--amp-btn-hover);
+  color: var(--amp-fg1);
+}
+
+/* ── Client ID input ── */
+.setup-input {
+  width: 100%;
+  background: var(--amp-bg1);
+  color: var(--amp-fg1);
+  border: var(--amp-border-width) solid var(--amp-border);
+  border-radius: var(--amp-radius);
+  font-family: var(--amp-font-ui);
+  font-size: 11px;
+  padding: 7px 10px;
+  outline: none;
+  letter-spacing: 0.5px;
+  transition: border-color 0.15s, box-shadow 0.15s;
+}
+
+.setup-input:focus {
+  border-color: var(--amp-accent);
+  box-shadow: 0 0 0 2px color-mix(in srgb, var(--amp-accent) 20%, transparent);
+}
+
+.setup-input--error {
+  border-color: #ff4444 !important;
+}
+
+.setup-input::placeholder {
+  color: var(--amp-fg2);
+  opacity: 0.5;
+}
+
+.setup-error {
+  font-family: var(--amp-font-ui);
+  font-size: 9px;
+  color: #ff6666;
+  letter-spacing: 0.3px;
+  margin-top: 2px;
+}
+
+/* ── Step 2 connect area ── */
+.setup-connect-area {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 16px;
+  padding: 12px 0 8px;
+}
+
+.setup-check {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-family: var(--amp-font-ui);
+  font-size: 10px;
+  color: var(--amp-fg2);
+  letter-spacing: 0.5px;
+}
+
+.setup-check__icon {
+  color: #1db954;
+  font-size: 13px;
+  text-shadow: 0 0 8px rgba(29, 185, 84, 0.5);
+}
+
+.setup-spotify-btn {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  background: #1db954;
+  color: #000;
+  border: none;
+  border-radius: 24px;
+  padding: 12px 24px;
+  font-family: var(--amp-font-ui);
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 0.8px;
+  cursor: pointer;
+  transition: transform 0.12s, box-shadow 0.12s;
+}
+
+.setup-spotify-btn:hover {
+  transform: scale(1.04);
+  box-shadow: 0 0 24px rgba(29, 185, 84, 0.45);
+}
+
+.setup-spotify-btn__icon {
+  display: flex;
+  align-items: center;
+}
+
+.setup-note {
+  font-family: var(--amp-font-ui);
+  font-size: 9px;
+  color: var(--amp-fg2);
+  opacity: 0.6;
+  text-align: center;
+  line-height: 1.7;
+  letter-spacing: 0.3px;
+}
+
+/* ── Footer ── */
+.setup-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 4px;
+  padding-top: 14px;
+  border-top: 1px solid var(--amp-border);
+}
+
+.setup-btn {
+  font-family: var(--amp-font-ui);
+  font-size: 10px;
+  padding: 6px 14px;
+  border-radius: var(--amp-radius);
+  cursor: pointer;
+  letter-spacing: 0.5px;
+  transition: all 0.12s;
+  border: var(--amp-border-width) solid transparent;
+}
+
+.setup-btn--primary {
+  background: var(--amp-accent);
+  color: var(--amp-bg1);
+  border-color: var(--amp-accent);
+}
+
+.setup-btn--primary:hover:not(:disabled) {
+  filter: brightness(1.15);
+  box-shadow: 0 0 12px color-mix(in srgb, var(--amp-accent) 40%, transparent);
+}
+
+.setup-btn--primary:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+}
+
+.setup-btn--ghost {
+  background: transparent;
+  color: var(--amp-fg2);
+  border-color: var(--amp-border);
+}
+
+.setup-btn--ghost:hover {
+  color: var(--amp-fg1);
+  border-color: var(--amp-fg2);
+}
